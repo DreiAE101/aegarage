@@ -1,0 +1,110 @@
+.shop-section {
+  padding: 100px 40px;
+  background: linear-gradient(180deg, #0d0d0d, #1a0000);
+  color: var(--text-light);
+  min-height: 100vh;
+}
+
+.shop-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.shop-header h1 {
+  font-size: 3rem;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.add-to-cart {
+  margin-top: 10px;
+  padding: 10px 16px;
+  background-color: #ff0000;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.add-to-cart:hover {
+  background-color: #cc0000;
+}
+
+
+.shop-search {
+  padding: 12px 20px;
+  font-size: 1rem;
+  border-radius: 8px;
+  border: none;
+  width: 300px;
+  max-width: 90%;
+  margin-bottom: 30px;
+}
+
+.shop-categories {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 12px;
+}
+
+.shop-categories button {
+  background-color: rgba(255, 255, 255, 0.1);
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  color: white;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.shop-categories button:hover,
+.shop-categories button.active {
+  background-color: #ff0000;
+}
+
+.shop-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.shop-card {
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 14px;
+  padding: 30px 20px;
+  backdrop-filter: blur(6px);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.shop-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 30px rgba(255, 0, 0, 0.2);
+}
+
+.shop-card img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+  margin-bottom: 20px;
+  filter: drop-shadow(0 0 40px rgba(255, 255, 255, 0.3));
+}
+
+.shop-card h3 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: white;
+}
+
+.shop-category {
+  font-size: 0.9rem;
+  color: #bbb;
+  margin-top: 6px;
+}

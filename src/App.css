@@ -1,38 +1,60 @@
-.App {
+.App-header {
+  background-color: #776161;
+  height: 110px;
+  display: flex;
+  align-items: center;
+  justify-content: center; /* centers the middle section */
+  position: relative; /* lets left/right be positioned absolutely */
+  color: white;
+  font-size: calc(10px + 2vmin);
+}
+
+/* Left Section */
+.header-left {
+  position: absolute;
+  left: 20px;
+}
+
+/* Right Section */
+.header-right {
+  position: absolute;
+  right: 20px;
+
+  display: flex;          /* makes contents line up horizontally */
+  align-items: center;    /* vertically centers them */
+  gap: 20px;              /* space between items */
+}
+
+
+/* Center Section */
+.header-center {
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+#menu-icon {
+  size: 20px;
+  height: auto;
+  transition: transform 0.2s ease;
+  
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.menu-iconr:hover {
+  transform: scale(1.1);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+
+body {
+  font-family: "Fredoka", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
 }
 
-.App-link {
-  color: #61dafb;
+:root {
+  --font-family: "Fredoka", sans-serif;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+button {
+  font-family: var(--font-family);
 }

@@ -1,0 +1,268 @@
+.payment-section {
+  background: linear-gradient(180deg, #5a0000, #ff1a1a);
+  padding: 80px 40px;
+  color: #fff;
+  min-height: 100vh;
+ 
+}
+
+.payment-title {
+  font-size: 3rem;
+  text-align: center;
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: #ffffff;
+  animation: glowPulse 2.5s infinite ease-in-out;
+}
+
+.payment-subtitle {
+  text-align: center;
+  font-size: 1.2rem;
+  color: #f0f0f0;
+  margin-bottom: 40px;
+  opacity: 0.9;
+  text-shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+}
+
+.payment-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 40px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.payment-form {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.2),
+    0 8px 24px rgba(0, 0, 0, 0.3),
+    0 12px 32px rgba(255, 0, 0, 0.2);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.payment-form h2 {
+  font-size: 1.4rem;
+  margin-top: 20px;
+  margin-bottom: 10px;
+  color: #ffffff;
+    animation: glowPulse 2.5s infinite ease-in-out;
+}
+
+.payment-form input,
+.payment-form select {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: rgba(255, 255, 255, 0.15);
+  color: #fff;
+  font-size: 1rem;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+}
+
+.payment-form input::placeholder {
+  color: #ddd;
+}
+
+.payment-form select option {
+  color: #333;
+}
+
+.payment-summary {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border-radius: 16px;
+  padding: 30px;
+  box-shadow:
+    0 4px 8px rgba(0, 0, 0, 0.2),
+    0 8px 24px rgba(0, 0, 0, 0.3),
+    0 12px 32px rgba(255, 0, 0, 0.2);
+  color: #fff;
+    text-align: center;
+}
+
+.payment-summary h2 {
+  font-size: 1.6rem;
+  margin-bottom: 20px;
+  color: #ffffff;
+    animation: glowPulse 2.5s infinite ease-in-out;
+}
+
+.summary-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 20px;
+}
+
+.summary-item img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 8px;
+  box-shadow: 0 0 12px rgba(255, 255, 255, 0.2);
+}
+
+.summary-item p {
+  margin: 4px 0;
+  font-size: 1rem;
+}
+
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  font-size: 1.1rem;
+  margin: 12px 0;
+}
+
+.summary-line.total {
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: #ffffff;
+}
+
+.place-order-btn {
+  padding: 14px 28px;
+  background-color: #ff3d3d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+}
+
+
+.place-order-btn:hover {
+  background-color: #c62828;
+}
+
+.error-text {
+  color: #ffffff;
+  font-size: 0.9rem;
+  margin-top: -8px;
+  margin-bottom: 10px;
+}
+
+
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(6px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal-box {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 40px;
+  text-align: center;
+  color: #fff;
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.3),
+    0 8px 24px rgba(255, 0, 0, 0.2);
+}
+
+.modal-box h2 {
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.modal-box p {
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+}
+
+.modal-box button {
+  padding: 12px 24px;
+  background-color: #ff3d3d;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.modal-box button:hover {
+  background-color: #c62828;
+}
+
+.success-text {
+  color: #00e676;
+  font-size: 1.1rem;
+  margin-top: 20px;
+  text-align: center;
+}
+
+
+.modal-actions {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.modal-actions button {
+  padding: 12px 24px;
+  background-color: #00e676;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.modal-actions button:hover {
+  background-color: #00c853;
+}
+
+
+/* Glow animation */
+@keyframes glowPulse {
+  0% {
+    text-shadow: 0 0 4px rgba(255, 255, 255, 0.4),
+                 0 0 8px rgba(255, 0, 0, 0.3),
+                 0 0 12px rgba(255, 0, 0, 0.2);
+  }
+  50% {
+    text-shadow: 0 0 6px rgba(255, 255, 255, 0.6),
+                 0 0 12px rgba(255, 0, 0, 0.5),
+                 0 0 18px rgba(255, 0, 0, 0.4);
+  }
+  100% {
+    text-shadow: 0 0 4px rgba(255, 255, 255, 0.4),
+                 0 0 8px rgba(255, 0, 0, 0.3),
+                 0 0 12px rgba(255, 0, 0, 0.2);
+  }
+}
+
+@media (max-width: 900px) {
+  .payment-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .payment-summary {
+    margin-top: 40px;
+  }
+}
